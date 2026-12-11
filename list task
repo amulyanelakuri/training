@@ -1,0 +1,13 @@
+devices = []
+print("Number of items:", len(devices))
+
+count = 0
+while count < 5:
+	device_name = input("Enter device name: ")
+	devices.append(device_name)
+	count += 1
+
+print("Number of items:", len(devices))
+
+for device in devices:
+	print(device)

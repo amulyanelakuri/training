@@ -1,0 +1,8 @@
+pname = input("Enter product name: ")
+pid = input(f'Enter product ID: ')
+pcost = float(input("Enter product cost: "))
+pstatus = input("Enter product status: ")
+print(f'Product name is: {pname}')
+print('-----------------------------------')
+print(f'{pname} ID is: {pid}')
+print('-----------------------------------')
